@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Camron Hofer — IT Systems Administrator & Cybersecurity Professional</title>
+  <title>Camron Hofer — IT Analyst, Identity & Endpoint Automation</title>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
@@ -125,6 +125,26 @@
     .mil-awards { display: flex; gap: 0.8rem; flex-wrap: wrap; }
     .mil-award { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; padding: 0.5rem 0.9rem; font-size: 0.8rem; display: flex; align-items: center; gap: 0.4rem; }
 
+    /* EXPERIENCE */
+    #experience { background: var(--warm-white); }
+    .timeline { display: grid; gap: 1.2rem; }
+    .timeline-card { background: var(--cream); border: 1px solid var(--sand); border-radius: 16px; padding: 1.6rem; }
+    .timeline-head { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; margin-bottom: 0.9rem; }
+    .timeline-role { font-size: 1rem; color: var(--charcoal); margin-bottom: 0.2rem; }
+    .timeline-company { color: var(--rust); font-size: 0.86rem; font-weight: 600; }
+    .timeline-meta { color: var(--light); font-size: 0.76rem; text-align: right; white-space: nowrap; }
+    .timeline-list { display: grid; gap: 0.55rem; }
+    .timeline-list div { display: flex; gap: 0.55rem; color: var(--mid); font-size: 0.86rem; line-height: 1.55; }
+    .timeline-list div::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: var(--rust); flex-shrink: 0; margin-top: 0.55rem; }
+
+    /* PROJECTS */
+    #projects { background: var(--cream); }
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.2rem; }
+    .project-card { background: var(--warm-white); border: 1px solid var(--sand); border-radius: 16px; padding: 1.4rem; }
+    .project-card h3 { font-family: 'Lora', serif; font-size: 1rem; margin-bottom: 0.45rem; }
+    .project-card p { color: var(--mid); font-size: 0.82rem; line-height: 1.65; }
+    .project-org { color: var(--clay); font-size: 0.72rem; font-weight: 600; margin-bottom: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
     /* SKILLS */
     #skills { background: var(--warm-white); }
     .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.2rem; }
@@ -194,6 +214,8 @@
       .nav-links { display: none; }
       .resume-block { flex-direction: column; }
       .hero-ctas { justify-content: center; }
+      .timeline-head { flex-direction: column; }
+      .timeline-meta { text-align: left; }
     }
   </style>
 </head>
@@ -203,9 +225,11 @@
   <div class="nav-logo">Camron Hofer</div>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#military">Military</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#certifications">Certs</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#resume">Resume</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -215,11 +239,11 @@
 <section id="hero">
   <div class="hero-inner">
     <div class="hero-text">
-      <div class="hero-tag">🔐 Available September 2026</div>
+      <div class="hero-tag">IT Analyst · Austin, Texas</div>
       <h1>Camron Hofer</h1>
-      <div class="hero-title-line">IT Systems Administrator &amp; Cybersecurity Professional</div>
-      <div class="clearance-badge">🛡️ Active Secret Security Clearance &nbsp;·&nbsp; DoD SkillBridge</div>
-      <p class="hero-sub">5+ years supporting enterprise IT in DoD environments. Specialized in IAM, PKI, Microsoft 365, and endpoint security. Currently completing the Microsoft Software &amp; Systems Academy (MSSA) — targeting systems administration and cloud infrastructure roles.</p>
+      <div class="hero-title-line">Identity &amp; Access Management · Endpoint Automation · Systems Engineering</div>
+      <div class="clearance-badge">🛡️ Current Secret Security Clearance &nbsp;·&nbsp; Army Veteran</div>
+      <p class="hero-sub">Systems administrator with 5+ years of enterprise IT experience across DoD and commercial data center environments. I build identity lifecycle automation, Intune and Autopilot solutions, and secure Microsoft 365 integrations that remove manual work and strengthen operations.</p>
       <div class="hero-ctas">
         <a href="#resume" class="btn btn-primary">📄 View Resume</a>
         <a href="#certifications" class="btn btn-outline">🏅 Certifications</a>
@@ -238,13 +262,13 @@
     <div class="section-divider reveal"></div>
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>Hi, I'm Camron — an IT Systems Administrator with over five years of experience supporting enterprise-grade infrastructure in Department of Defense environments. I thrive on solving complex identity and systems challenges while keeping mission-critical operations running smoothly and securely.</p>
-        <p>My expertise spans IAM and PKI operations, Microsoft 365 and Entra ID administration, endpoint management via Intune, and Tier II/III escalation support for large user populations. I've led large-scale migrations, managed classified network accounts, and served as a certified Enhanced Trusted Agent (ETA) for DoD credential lifecycle management.</p>
-        <p>I'm a U.S. Army veteran currently transitioning through the DoD SkillBridge program into the Microsoft Software &amp; Systems Academy (MSSA), sharpening my cloud and server administration skills. I'm pursuing my B.S. in Information Technology at Purdue Global and actively targeting full-time roles beginning September 2026.</p>
+        <p>Hi, I'm Camron — an Army veteran and systems administrator with 5+ years of enterprise IT experience across Department of Defense and commercial data center environments.</p>
+        <p>I am currently an IT Analyst at Nexus Data Centers, where I build identity lifecycle automation and integrations across Microsoft Entra ID, Intune, Exchange Online, SharePoint, Teams, and Atlassian Cloud. I manage 500+ Intune-enrolled devices and focus on reducing manual processes through PowerShell, Microsoft Graph, and auditable change control.</p>
+        <p>My background includes Army help desk leadership, Active Directory, PKI and smart card operations, endpoint security, incident escalation, and support for 500+ users. I hold a current Secret clearance and am pursuing my B.S. in Information Technology at Purdue Global.</p>
         <div class="about-stats">
           <div class="stat"><div class="stat-num">5+</div><div class="stat-label">Yrs Experience</div></div>
-          <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Users Supported</div></div>
-          <div class="stat"><div class="stat-num">300+</div><div class="stat-label">Endpoints Managed</div></div>
+          <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Intune Devices</div></div>
+          <div class="stat"><div class="stat-num">345</div><div class="stat-label">Windows LAPS Devices</div></div>
         </div>
       </div>
       <div class="about-sidebar reveal">
@@ -255,9 +279,9 @@
         </div>
         <div class="highlight-card">
           <div class="highlight-card-title">📍 Location & Status</div>
-          <div class="highlight-item"><span class="hi-dot"></span>San Antonio, TX</div>
-          <div class="highlight-item"><span class="hi-dot"></span>DoD SkillBridge — April–July 2026</div>
-          <div class="highlight-item"><span class="hi-dot"></span>Available Full-Time: Sept 2026</div>
+          <div class="highlight-item"><span class="hi-dot"></span>Austin, TX</div>
+          <div class="highlight-item"><span class="hi-dot"></span>IT Analyst — Nexus Data Centers</div>
+          <div class="highlight-item"><span class="hi-dot"></span>Current Secret Clearance</div>
         </div>
         <div class="highlight-card">
           <div class="highlight-card-title">🏹 Target Roles</div>
@@ -266,6 +290,60 @@
           <div class="highlight-item"><span class="hi-dot"></span>Identity &amp; Access Management</div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <p class="section-label reveal">Professional Experience</p>
+    <h2 class="reveal">Selected Roles</h2>
+    <div class="section-divider reveal"></div>
+    <div class="timeline">
+      <article class="timeline-card reveal">
+        <div class="timeline-head">
+          <div>
+            <h3 class="timeline-role">IT Analyst</h3>
+            <div class="timeline-company">Nexus Data Centers</div>
+          </div>
+          <div class="timeline-meta">Aug 2026 – Present<br>Austin, Texas · On-site</div>
+        </div>
+        <div class="timeline-list">
+          <div>Built onboarding automation that reconciles HR data with directory records and provisions accounts across 200+ joiners, movers, leavers, and contractor conversions.</div>
+          <div>Developed PowerShell tooling and a WPF Nexus Admin Center app with dry-run modes for repeatable identity lifecycle operations.</div>
+          <div>Configured Entra ID SCIM provisioning to Atlassian Cloud and redesigned access assignment around least-privileged department membership.</div>
+          <div>Managed 500+ Intune devices, 100+ Windows Autopilot deployments, Windows LAPS, Win32/Store app packaging, and Microsoft 365 administration.</div>
+        </div>
+      </article>
+      <article class="timeline-card reveal">
+        <div class="timeline-head">
+          <div>
+            <h3 class="timeline-role">Senior IT Specialist / Help Desk Manager</h3>
+            <div class="timeline-company">U.S. Army</div>
+          </div>
+          <div class="timeline-meta">Sep 2024 – Sep 2026<br>Fort Campbell, Kentucky · On-site</div>
+        </div>
+        <div class="timeline-list">
+          <div>Led and mentored a 2–6 person help desk team supporting 500+ users across Windows, Microsoft 365, Active Directory, Intune, and network infrastructure.</div>
+          <div>Served as the primary escalation point for Tier II/III identity, endpoint, and infrastructure incidents.</div>
+          <div>Administered Enhanced Trusted Agent operations for smart card issuance, revocation, PIN resets, and credential lifecycle compliance.</div>
+          <div>Maintained endpoint security across 300+ devices and supported a 300-device migration and 800-account data center migration.</div>
+        </div>
+      </article>
+      <article class="timeline-card reveal">
+        <div class="timeline-head">
+          <div>
+            <h3 class="timeline-role">Information Technology Specialist</h3>
+            <div class="timeline-company">U.S. Army</div>
+          </div>
+          <div class="timeline-meta">Jan 2021 – Sep 2024<br>Fort Campbell, Kentucky · On-site</div>
+        </div>
+        <div class="timeline-list">
+          <div>Delivered Tier I/II support for hardware, software, network, authentication, and VoIP issues in a secure enterprise environment.</div>
+          <div>Provisioned accounts, reset passwords, tracked incidents in ServiceNow and BMC Remedy, and supported imaging and hardware refresh work.</div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -279,10 +357,10 @@
     <div class="military-banner reveal">
       <div class="mil-icon">🎖️</div>
       <div class="mil-content">
-        <h3>U.S. Army — Sergeant (SGT) | IT Specialist (25B)</h3>
-        <div class="mil-sub">Fort Campbell, KY &nbsp;·&nbsp; January 2021 – September 2026 &nbsp;·&nbsp; 5+ Years Active Service</div>
+        <h3>U.S. Army — IT Specialist &amp; Help Desk Manager</h3>
+        <div class="mil-sub">Fort Campbell, KY &nbsp;·&nbsp; January 2021 – September 2026 &nbsp;·&nbsp; 5+ Years of Service</div>
         <p style="color:rgba(255,255,255,0.75); font-size:0.88rem; max-width:600px; line-height:1.75; margin-bottom:1.2rem;">
-          Served as Senior IT Support Specialist and Help Desk Lead supporting enterprise DoD infrastructure. Led IAM and PKI operations for a Brigade element, managed 250+ accounts on classified networks during Operation INHERENT RESOLVE, and coordinated the migration of 300+ endpoints and 800+ users to the Army's AUDS system with zero major service disruption.
+          Delivered Tier I/III enterprise IT support, then led a help desk team supporting 500+ users. Managed Active Directory, Microsoft 365, Entra ID, Intune, Cisco network infrastructure, and Enhanced Trusted Agent operations for secure credential lifecycle management.
         </p>
         <div class="mil-awards">
           <div class="mil-award">🏅 Army Commendation Medal w/ C Device</div>
@@ -305,8 +383,8 @@
         <div class="skill-icon">🔐</div>
         <div class="skill-name">Identity &amp; Access Management</div>
         <div class="skill-tags">
-          <span class="tag">Active Directory</span><span class="tag">Entra ID</span><span class="tag">PKI / Entrust</span>
-          <span class="tag">Smart Card Mgmt</span><span class="tag">MFA</span><span class="tag">ETA</span>
+          <span class="tag">Active Directory</span><span class="tag">Entra ID</span><span class="tag">SCIM / SSO</span>
+          <span class="tag">Smart Cards</span><span class="tag">MFA</span><span class="tag">PIM / Windows LAPS</span>
         </div>
       </div>
       <div class="skill-card reveal">
@@ -314,23 +392,23 @@
         <div class="skill-name">Microsoft 365 &amp; Cloud</div>
         <div class="skill-tags">
           <span class="tag">Exchange Online</span><span class="tag">Teams</span><span class="tag">SharePoint</span>
-          <span class="tag">OneDrive</span><span class="tag">Intune</span><span class="tag">Azure</span>
+          <span class="tag">OneDrive</span><span class="tag">Intune</span><span class="tag">Autopilot</span>
         </div>
       </div>
       <div class="skill-card reveal">
         <div class="skill-icon">🖥️</div>
         <div class="skill-name">Systems &amp; Endpoint</div>
         <div class="skill-tags">
-          <span class="tag">Windows 10/11</span><span class="tag">VMware</span><span class="tag">Intune MDM</span>
-          <span class="tag">Imaging</span><span class="tag">Hardware</span>
+          <span class="tag">Windows 10/11</span><span class="tag">Windows Server Lab</span><span class="tag">Intune MDM</span>
+          <span class="tag">Win32 Packaging</span><span class="tag">PowerShell</span>
         </div>
       </div>
       <div class="skill-card reveal">
         <div class="skill-icon">🛡️</div>
         <div class="skill-name">Security &amp; Compliance</div>
         <div class="skill-tags">
-          <span class="tag">DoD PKI Policy</span><span class="tag">Endpoint Compliance</span>
-          <span class="tag">Incident Response</span><span class="tag">SIPR/NIPR</span>
+          <span class="tag">DoD Security</span><span class="tag">Endpoint Compliance</span>
+          <span class="tag">Least Privilege</span><span class="tag">SIPR/NIPR</span>
         </div>
       </div>
       <div class="skill-card reveal">
@@ -365,7 +443,7 @@
         <div class="cert-info">
           <h3>ISC² Certified in Cybersecurity (CC)</h3>
           <div class="cert-issuer">ISC² — International Information System Security Certification Consortium</div>
-          <div class="cert-year">Cert #3457787 &nbsp;·&nbsp; Feb 2026 </div>
+          <div class="cert-year">January 2026</div>
           <span class="cert-status active">✓ Active</span>
         </div>
       </div>
@@ -375,26 +453,16 @@
           <h3>CompTIA Security+ (SY0-701)</h3>
           <div class="cert-issuer">CompTIA</div>
           <div class="cert-year">Mar 2026 – Mar 2029</div>
-          <div class="cert-year" style="font-size:0.68rem; word-break:break-all; color:var(--light);">ID: e36e1655efeb41ecb78f763ca10e4d6b&nbsp</div>
           <span class="cert-status active">✓ Active</span>
         </div>
       </div>
-      <div class="cert-card training reveal">
+      <div class="cert-card active reveal">
         <div class="cert-badge mssa">🏫</div>
         <div class="cert-info">
           <h3>Microsoft Software &amp; Systems Academy (MSSA)</h3>
           <div class="cert-issuer">Microsoft — Server &amp; Cloud Administration Track</div>
           <div class="cert-year">DoD SkillBridge &nbsp;·&nbsp; April – July 2026</div>
-          <span class="cert-status training">⚡ In Progress</span>
-        </div>
-      </div>
-      <div class="cert-card training reveal">
-        <div class="cert-badge army">🎖️</div>
-        <div class="cert-info">
-          <h3>Enhanced Trusted Agent (ETA)</h3>
-          <div class="cert-issuer">U.S. Army / DoD PKI Program</div>
-          <div class="cert-year">DoD Credential Lifecycle Management</div>
-          <span class="cert-status active">✓ Certified</span>
+          <span class="cert-status active">✓ Completed</span>
         </div>
       </div>
       <div class="cert-card training reveal">
@@ -402,7 +470,7 @@
         <div class="cert-info">
           <h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3>
           <div class="cert-issuer">Microsoft</div>
-          <div class="cert-year">ID: 9522AB028B6CC1E6 &nbsp;·&nbsp; APR 2026 </div>
+          <div class="cert-year">April 2026</div>
           <span class="cert-status active">✓ Complete</span>
         </div>
       </div>
@@ -411,10 +479,50 @@
         <div class="cert-info">
           <h3>Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)</h3>
           <div class="cert-issuer">Microsoft</div>
-          <div class="cert-year">ID: F9A5CBA59825D94D &nbsp;·&nbsp; MAY 2026 </div>
+          <div class="cert-year">May 2026</div>
           <span class="cert-status active">✓ Complete</span>
         </div>
       </div>
+      <div class="cert-card progress reveal">
+        <div class="cert-badge microsoft">📈</div>
+        <div class="cert-info">
+          <h3>Microsoft 365 Administrator Expert (MS-102)</h3>
+          <div class="cert-issuer">Microsoft</div>
+          <div class="cert-year">Exam in progress</div>
+          <span class="cert-status progress">In Progress</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <p class="section-label reveal">Technical Projects</p>
+    <h2 class="reveal">Automation &amp; Infrastructure</h2>
+    <div class="section-divider reveal"></div>
+    <div class="project-grid">
+      <article class="project-card reveal">
+        <div class="project-org">Nexus Data Centers</div>
+        <h3>Windows Autopilot Provisioning Engine</h3>
+        <p>Built a SYSTEM-level provisioning engine with registry status tracking, Pester-tested releases, TLS 1.2, Dell Authenticode checks, and restart-race protections.</p>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-org">Nexus Data Centers</div>
+        <h3>Legal Ops Top 5 Tracker</h3>
+        <p>Built an Outlook add-in and Power Automate flow that routed email into a Legal Ops Planner board for a three-user pilot.</p>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-org">U.S. Army S6 / IT Section</div>
+        <h3>Help Desk Workflow Automation</h3>
+        <p>Replaced a manual notebook process with Microsoft Forms, Power Automate, Microsoft Lists, and QR-code ticket submission for real-time tracking.</p>
+      </article>
+      <article class="project-card reveal">
+        <div class="project-org">Purdue Global MSSA Lab</div>
+        <h3>Windows Server &amp; Cloud Administration</h3>
+        <p>Deployed Active Directory, DNS, DHCP, GPO, Entra ID provisioning, MFA, and Conditional Access lab environments.</p>
+      </article>
     </div>
   </div>
 </section>
@@ -428,18 +536,18 @@
     <div class="resume-block reveal">
       <div class="resume-info">
         <h3>Download My Full Resume</h3>
-        <p>A complete look at my DoD IT career, technical skills, education, certifications, and military service record.</p>
+        <p>A complete look at my enterprise identity, endpoint automation, IT leadership, education, certifications, and military service.</p>
         <div class="resume-highlights">
-          <div class="resume-item"><span class="resume-dot"></span>5+ years Tier II/III IT support in DoD enterprise environments</div>
-          <div class="resume-item"><span class="resume-dot"></span>IAM &amp; PKI operations — Enhanced Trusted Agent (ETA) certified</div>
-          <div class="resume-item"><span class="resume-dot"></span>M365, Entra ID, Intune, VMware administration</div>
-          <div class="resume-item"><span class="resume-dot"></span>Large-scale migrations: 300+ endpoints, 800+ user accounts</div>
-          <div class="resume-item"><span class="resume-dot"></span>Army Commendation Medal — Operation INHERENT RESOLVE</div>
+          <div class="resume-item"><span class="resume-dot"></span>IT Analyst at Nexus Data Centers managing 500+ Intune devices</div>
+          <div class="resume-item"><span class="resume-dot"></span>Entra ID, SCIM, Intune, Autopilot, Windows LAPS, and PowerShell automation</div>
+          <div class="resume-item"><span class="resume-dot"></span>Former U.S. Army Help Desk Manager supporting 500+ users</div>
+          <div class="resume-item"><span class="resume-dot"></span>Security+, ISC2 CC, AZ-900, and SC-900 certifications</div>
+          <div class="resume-item"><span class="resume-dot"></span>MSSA graduate — Server and Cloud Administration</div>
         </div>
       </div>
       <div style="display:flex; flex-direction:column; gap:0.8rem; flex-shrink:0;">
-        <a href="C.Hofer.Resume.docx" class="btn btn-primary" download>⬇️ Download PDF</a>
-        <a href="C.Hofer.Resume.docx" class="btn btn-outline" target="_blank">👁️ View Online</a>
+        <a href="CH-resume.pdf" class="btn btn-primary" download>⬇️ Download PDF</a>
+        <a href="C.Hofer.Resume.docx" class="btn btn-outline" download>⬇️ Download DOCX</a>
       </div>
     </div>
   </div>
@@ -451,7 +559,7 @@
     <p class="section-label reveal">Say Hello</p>
     <h2 class="reveal">Get In Touch</h2>
     <div class="section-divider reveal"></div>
-    <p style="color:rgba(255,255,255,0.5); font-size:0.9rem;" class="reveal">Open to full-time roles in systems administration, cloud infrastructure, and identity security — available September 2026.</p>
+    <p style="color:rgba(255,255,255,0.5); font-size:0.9rem;" class="reveal">Systems engineering, identity and access management, endpoint automation, and enterprise IT operations.</p>
     <div class="contact-grid">
       <a href="mailto:camronhofer@outlook.com" class="contact-card reveal">
         <div class="contact-card-icon">✉️</div>
@@ -463,10 +571,10 @@
         <div class="contact-card-label">Phone</div>
         <div class="contact-card-value">(830) 955-0159</div>
       </a>
-      <a href="https://linkedin.com/in/camron-h-a16339234" target="_blank" class="contact-card reveal">
+      <a href="https://linkedin.com/in/camronhofer" target="_blank" class="contact-card reveal">
         <div class="contact-card-icon">🔗</div>
         <div class="contact-card-label">LinkedIn</div>
-        <div class="contact-card-value">linkedin.com/in/camron-h-a16339234</div>
+        <div class="contact-card-value">linkedin.com/in/camronhofer</div>
       </a>
       <a href="https://github.com/camronhofer1" target="_blank" class="contact-card reveal">
         <div class="contact-card-icon">🐙</div>
