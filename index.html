@@ -230,7 +230,7 @@
     /* ANIMATIONS */
     @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
     .reveal { transition: opacity 0.35s ease, transform 0.35s ease; }
-    .js .reveal { opacity: 0; transform: translateY(12px); }
+    .js .reveal { opacity: 1; transform: none; }
     @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
     .js .reveal.visible, .reveal.visible { opacity: 1; transform: translateY(0); }
 
@@ -637,7 +637,7 @@
 </footer>
 
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
+  const yearEl = document.getElementById('year'); if (yearEl) yearEl.textContent = new Date().getFullYear();
   const reveals = document.querySelectorAll('.reveal');
   const showEl = (el) => el.classList.add('visible');
   if ('IntersectionObserver' in window) {
