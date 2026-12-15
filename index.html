@@ -15,6 +15,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Camron Hofer","jobTitle":"IT Analyst — Identity & Endpoint Automation","worksFor":{"@type":"Organization","name":"Nexus Data Centers"},"address":{"@type":"PostalAddress","addressLocality":"Austin","addressRegion":"TX","addressCountry":"US"},"url":"https://camronhofer1.github.io/mylink/","sameAs":["https://linkedin.com/in/camronhofer","https://github.com/camronhofer1"],"knowsAbout":["Identity and Access Management","Microsoft Entra ID","Microsoft Intune","Windows Autopilot","PowerShell Automation","Endpoint Management"]}
   </script>
+  <script>document.documentElement.classList.add("js");</script>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
@@ -39,7 +40,7 @@
     /* NAV */
     nav {
       position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      background: rgba(255,255,255,0.97); backdrop-filter: blur(10px);
+      background: #ffffff;
       border-bottom: 1px solid var(--sand);
       padding: 0 2rem; display: flex; align-items: center; justify-content: space-between; height: 60px;
     }
@@ -58,12 +59,12 @@
     #hero::before {
       content: ''; position: absolute; top: -100px; right: -100px;
       width: 500px; height: 500px;
-      background: radial-gradient(circle, rgba(37,99,235,0.14) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: 0;
+      background: radial-gradient(circle, rgba(37,99,235,0.07) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: 0;
     }
     #hero::after {
       content: ''; position: absolute; bottom: -80px; left: -80px;
       width: 400px; height: 400px;
-      background: radial-gradient(circle, rgba(8,145,178,0.12) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: 0;
+      background: radial-gradient(circle, rgba(8,145,178,0.06) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: 0;
     }
     .hero-inner { max-width: 920px; margin: 0 auto; position: relative; z-index: 1; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; }
     .hero-text {}
@@ -72,26 +73,26 @@
       background: var(--navy-light); color: var(--navy);
       font-size: 0.73rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
       padding: 0.35rem 0.9rem; border-radius: 100px; margin-bottom: 1.2rem;
-      animation: fadeUp 0.6s ease both;
+      animation: fadeUp 0.45s ease both;
     }
-    h1 { font-family: 'DM Sans', sans-serif; letter-spacing: -0.03em; font-weight: 700; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.15; color: var(--charcoal); margin-bottom: 0.6rem; animation: fadeUp 0.6s 0.1s ease both; }
+    h1 { font-family: 'DM Sans', sans-serif; letter-spacing: -0.03em; font-weight: 700; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.15; color: var(--charcoal); margin-bottom: 0.6rem; animation: fadeUp 0.45s ease both; }
     h1 em { font-style: italic; color: var(--rust); }
-    .hero-title-line { font-size: 1rem; color: var(--clay); font-weight: 500; margin-bottom: 1rem; animation: fadeUp 0.6s 0.15s ease both; }
-    .hero-sub { font-size: 0.95rem; color: var(--mid); max-width: 500px; margin-bottom: 2rem; font-weight: 300; line-height: 1.8; animation: fadeUp 0.6s 0.2s ease both; }
+    .hero-title-line { font-size: 1rem; color: var(--clay); font-weight: 500; margin-bottom: 1rem; animation: fadeUp 0.45s ease both; }
+    .hero-sub { font-size: 0.95rem; color: var(--mid); max-width: 500px; margin-bottom: 2rem; font-weight: 300; line-height: 1.8; animation: fadeUp 0.45s ease both; }
     .clearance-badge {
       display: inline-flex; align-items: center; gap: 0.5rem;
       background: linear-gradient(135deg, #0b2447, #1d4ed8);
       color: white; border-radius: 8px; padding: 0.5rem 1rem;
       font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em;
-      margin-bottom: 1.5rem; animation: fadeUp 0.6s 0.22s ease both;
+      margin-bottom: 1.5rem; animation: fadeUp 0.45s ease both;
     }
-    .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; animation: fadeUp 0.6s 0.3s ease both; }
+    .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; animation: fadeUp 0.45s ease both; }
     .hero-photo {
       width: 240px; height: 240px; border-radius: 50%;
       object-fit: cover; object-position: center top;
       border: 4px solid white;
       box-shadow: 0 12px 40px rgba(0,0,0,0.15), 0 0 0 8px var(--sand);
-      animation: fadeUp 0.6s 0.05s ease both;
+      animation: fadeUp 0.45s ease both;
       flex-shrink: 0;
     }
 
@@ -228,9 +229,10 @@
 
     /* ANIMATIONS */
     @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
-    .reveal { opacity: 0; transform: translateY(12px); transition: opacity 0.35s ease, transform 0.35s ease; }
+    .reveal { transition: opacity 0.35s ease, transform 0.35s ease; }
+    .js .reveal { opacity: 0; transform: translateY(12px); }
     @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .js .reveal.visible, .reveal.visible { opacity: 1; transform: translateY(0); }
 
     /* RESPONSIVE */
     @media (max-width: 700px) {
@@ -240,6 +242,7 @@
       .nav-links { display: none; }
       .resume-block { flex-direction: column; }
       .hero-ctas { justify-content: center; }
+      .hero-ctas .btn { flex: 1 1 130px; justify-content: center; }
       #hero::before { width: 260px; height: 260px; top: -120px; right: -120px; }
       #hero::after { width: 220px; height: 220px; bottom: -120px; left: -120px; }
       .impact-grid { grid-template-columns: repeat(2, 1fr); }
@@ -636,14 +639,22 @@
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
   const reveals = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => entry.target.classList.add('visible'), i * 30);
-      }
-    });
-  }, { threshold: 0.05, rootMargin: '0px 0px 80px 0px' });
-  reveals.forEach(el => observer.observe(el));
+  const showEl = (el) => el.classList.add('visible');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => showEl(entry.target), i * 30);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px 80px 0px' });
+    reveals.forEach(el => observer.observe(el));
+  } else {
+    reveals.forEach(showEl);
+  }
+  // Failsafe: content must never stay hidden if reveal triggers misfire.
+  setTimeout(() => reveals.forEach(showEl), 3500);
 
   const shareBtn = document.getElementById('shareBtn');
   if (shareBtn) shareBtn.addEventListener('click', async () => {
